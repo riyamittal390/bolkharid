@@ -20,6 +20,8 @@ const DEV = {
   'ठीक': 'theek', 'सही': 'sahi', 'नहीं': 'nahi',
   'रेट': 'rate', 'भाव': 'bhav',
   'मंगाऊं': 'mangaun', 'मंगाऊँ': 'mangaun'
+  'और': 'aur',
+  'उधर': 'udhaar',
 }
 
 export function normalize(text = '') {
