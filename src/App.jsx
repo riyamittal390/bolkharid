@@ -13,7 +13,10 @@ const SAMPLES = ['Maggi khatam hone wali hai', 'Biscuit abhi bahut pada hai', '4
 
 export default function App() {
   const [data, setData] = useState(load)
-  const [stage, setStage] = useState('idle') // idle | billConfirm | budgetConfirm | order | preview | sent | ask
+  const [stage, setStage] = useState(() => {
+      const saved = load()
+      return saved.budget ? 'order' : 'idle'
+  })  
   const [pending, setPending] = useState(null)
   const [transcript, setTranscript] = useState('')
   const [reply, setReply] = useState('Mic dabao aur bolo.')
