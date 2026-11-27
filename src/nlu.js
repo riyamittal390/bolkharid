@@ -9,7 +9,7 @@ const DEV = {
   'छह': 'chhe', 'सात': 'saat', 'आठ': 'aath',
   'नौ': 'nau', 'दस': 'das',
   'नकद': 'cash', 'कैश': 'cash', 'उधार': 'udhaar',
-  'और': 'aur', 'या': 'or',
+  'और': 'aur', 'या': 'or', 'उधर': 'udhaar',
   'कम': 'kam', 'खतम': 'khatam', 'खत्म': 'khatam',
   'ख़त्म': 'khatam', 'बहुत': 'bahut',
   'ज्यादा': 'zyada', 'ज़्यादा': 'zyada',
