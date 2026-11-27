@@ -1,4 +1,3 @@
-
 const DEV = {
   'हज़ार': 'hazaar', 'हजार': 'hazaar',
   'सौ': 'sau', 'साढ़े': 'saade', 'सवा': 'sawa',
