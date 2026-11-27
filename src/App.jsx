@@ -43,7 +43,8 @@ export default function App() {
   function mark(ids, status) {
     setData(d => ({ ...d, products: d.products.map(p => ids.includes(p.id) ? { ...p, status } : p),
       removed: d.removed.filter(i => !ids.includes(i)), added: status === 'overstocked' ? d.added.filter(i => !ids.includes(i)) : d.added }))
-    if (['order', 'preview', 'sent'].includes(stage)) setStage('idle')
+    if (data.budget) setStage('order')
+    else setStage('idle')
     say(`${ids.map(name).join(' aur ')} ${status === 'low' ? 'low' : 'zyada stock'} mark kar diya.`)
   }
 
